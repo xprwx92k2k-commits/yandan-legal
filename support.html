@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>验单 DocRule · 技术支持</title>
+<style>
+  :root{
+    --ink:#141619; --body:#3d444d; --muted:#7b848e;
+    --line:#e6e8ec; --bg:#fbfbfc; --accent:#1f6f5c; --accent-soft:#e8f2ef;
+  }
+  *{box-sizing:border-box;}
+  html,body{margin:0;padding:0;}
+  body{
+    background:var(--bg); color:var(--body);
+    font-family:"Noto Sans SC",-apple-system,BlinkMacSystemFont,"PingFang SC","Helvetica Neue",Arial,sans-serif;
+    font-size:15px; line-height:1.9; -webkit-font-smoothing:antialiased;
+  }
+  header{
+    position:sticky; top:0; z-index:20;
+    backdrop-filter:saturate(180%) blur(12px);
+    background:rgba(251,251,252,.86); border-bottom:1px solid var(--line);
+  }
+  .bar{max-width:840px; margin:0 auto; padding:16px 24px; display:flex; align-items:center; gap:24px; flex-wrap:wrap;}
+  .brand{font-family:"Noto Serif SC",serif; font-size:17px; font-weight:700; color:var(--ink); letter-spacing:.02em;}
+  .brand span{font-family:"Noto Sans SC",sans-serif; font-weight:400; font-size:12px; color:var(--muted); margin-left:8px; letter-spacing:.08em;}
+  nav{display:flex; gap:6px; margin-left:auto;}
+  nav a{
+    display:inline-block; padding:6px 12px; border-radius:8px; text-decoration:none;
+    color:var(--muted); font-size:13px;
+  }
+  nav a:hover{color:var(--ink); background:#f0f1f3;}
+  nav a.active{color:var(--accent); background:var(--accent-soft); font-weight:500;}
+  main{max-width:840px; margin:0 auto; padding:56px 24px 96px;}
+  .meta{font-size:12px; color:var(--muted); letter-spacing:.04em; margin-bottom:14px;}
+  h1{
+    font-family:"Noto Serif SC",serif; font-size:34px; line-height:1.35; font-weight:700;
+    color:var(--ink); margin:0 0 14px; letter-spacing:.01em;
+  }
+  .lede{font-size:16px; color:var(--body); margin:0 0 12px; max-width:640px;}
+  .divider{height:1px; background:var(--line); margin:36px 0 8px;}
+  h2{
+    font-size:16px; font-weight:500; color:var(--ink);
+    margin:38px 0 10px; padding-left:14px; border-left:2px solid var(--accent);
+    line-height:1.5;
+  }
+  p{margin:0 0 12px;}
+  ul{margin:0 0 12px; padding-left:20px;}
+  li{margin:6px 0;}
+  .note{
+    background:var(--accent-soft); border-radius:10px; padding:16px 18px;
+    font-size:14px; color:#1c4d41; margin:22px 0;
+  }
+  .grid{display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:14px; margin:22px 0 8px;}
+  .card{border:1px solid var(--line); border-radius:12px; padding:16px 18px; background:#fff;}
+  .card h3{margin:0 0 6px; font-size:13px; font-weight:500; color:var(--ink);}
+  .card p{margin:0; font-size:13px; color:var(--muted); line-height:1.75;}
+  footer{border-top:1px solid var(--line); margin-top:64px; padding-top:24px; font-size:12px; color:var(--muted);}
+  footer a{color:var(--accent); text-decoration:none;}
+  .view{display:none;}
+  .view.active{display:block; animation:fade .25s ease;}
+  @keyframes fade{from{opacity:0; transform:translateY(4px);} to{opacity:1; transform:none;}}
+  @media (max-width:600px){
+    h1{font-size:26px;} main{padding:36px 20px 72px;} .bar{padding:12px 20px; gap:12px;}
+    nav{margin-left:0; width:100%;}
+  }
+</style>
+</head>
+<body>
+<header>
+  <div class="bar">
+    <div class="brand">验单 DocRule<span>SUPPORT</span></div>
+    <nav>
+      <a href="index.html">隐私政策</a>
+      <a href="support.html" class="active">技术支持</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <div class="meta">最近更新 2026 年 12 月 11 日</div>
+  <h1>技术支持</h1>
+  <p class="lede">遇到问题先看下面几条，大多数情况一分钟能解决。解决不了就发邮件，附上文档类型和系统版本，我按顺序回。</p>
+
+  <h2>一、常见问题</h2>
+  <ul>
+    <li><strong>提示「读取失败」或「解包失败」</strong>：多为加密 PDF 或文件已被占用。先用预览打开确认能看，再重新拖入一次。</li>
+    <li><strong>整批都被判「不适用」</strong>：说明当前规则包和文档类型不匹配，在右栏换一个规则包再跑。</li>
+    <li><strong>报告里的结论和预期不同</strong>：点开待处理项能看到原文位置，规则是可按 JSON 自行修改的，改完存到规则目录即可生效。</li>
+    <li><strong>订阅没生效</strong>：在「设置 → 订阅」里点「恢复购买」，Apple ID 需与购买时一致。</li>
+    <li><strong>误判否定句／引用句</strong>：新版已能识别「无需预付定金」「模板示例：…」这类语境，若仍有误判请把脱敏后的片段发我。</li>
+  </ul>
+
+  <div class="note">文档本身不会离开你的电脑，所以我也拿不到你的文件。排查时只需要文字片段或截图，不用发原件。</div>
+
+  <h2>二、联系</h2>
+  <ul>
+    <li>邮箱：<a href="mailto:jielemesupport@163.com">jielemesupport@163.com</a></li>
+    <li>回复时间：工作日 15 个工作日内答复。</li>
+    <li>请附：macOS 版本、验单版本（设置里可查）、问题发生的操作步骤。</li>
+  </ul>
+
+  <h2>三、退款与取消订阅</h2>
+  <ul>
+    <li>订阅由 Apple 管理，取消在「系统设置 → Apple 账户 → 订阅」里操作。</li>
+    <li>退款需向 Apple 申请：<a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a>。</li>
+  </ul>
+
+  <footer>
+    <p>验单 DocRule · <a href="index.html">隐私政策与免责声明</a></p>
+  </footer>
+</main>
+</body>
+</html>
